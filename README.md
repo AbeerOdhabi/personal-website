@@ -1,38 +1,24 @@
 # Personal Portfolio Website
 
-This is my personal portfolio website created as part of my Smart Methods training.
+Static HTML and CSS source for a personal engineering portfolio. This
+repository has no verified live deployment URL.
 
-## About Me
+## About
 
-I am Abeer Ahmed, a Computer Science graduate interested in Artificial Intelligence, Python development, and backend development.
+B.Sc. in Computer Science from Arab Open University. Interested in junior AI
+engineering, Python development, and backend engineering roles.
 
-## Technologies Used
+## Verified project work
 
-- HTML
-- CSS
-- Git
-- GitHub
-- GitHub Pages
+- [Petal & Page Bookstore](https://github.com/AbeerOdhabi/petal-page-bookstore):
+  FastAPI, SQLAlchemy, SQLite, JavaScript, and an optional Gemini shopping
+  agent. Sandbox project; not publicly hosted.
+- [SmartOps Agent](https://github.com/AbeerOdhabi/smartops_agent/tree/phase1-foundation):
+  local-document RAG with FastAPI, FAISS/NumPy retrieval, and automated tests.
+- [Hospital Data Pipeline](https://github.com/AbeerOdhabi/hospital-data-pipeline):
+  Python and SQLite processing of synthetic operational data.
 
-## Skills
+## Run locally
 
-- Python
-- FastAPI
-- REST APIs
-- RAG
-- Large Language Models (LLMs)
-- AI Applications
-
-## Featured Project
-
-### SmartOps Agent
-
-An AI-powered assistant that uses Retrieval-Augmented Generation (RAG) and Large Language Models (LLMs) to retrieve information from documents and generate relevant answers.
-
-## Live Website
-
-https://abeerengineer405.github.io/personal-website/
-
-## Author
-
-Abeer Ahmed
+Open `index.html` in a browser. The page is static and has no backend or build
+step.
